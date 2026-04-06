@@ -1,20 +1,21 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+/*
+* File: App.js
+* Author: Bartha Levente Gábor
+* Copyright: 2026, Bartha Levente Gábor
+* Description: Calculates the area of a rhombus
+* Group: Szoft II-N
+* Date: 2026-04-06
+* Github: https://github.com/barthaleventegabor/
+* Licenc: MIT
+*/
+
+import { NavigationContainer } from '@react-navigation/native';
+import RouteStack from './RouteStack';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <NavigationContainer>
+      <RouteStack />
+    </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
